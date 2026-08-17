@@ -1,0 +1,65 @@
+{
+  "paragraphs": [
+    {
+      "content": "All amounts shown are in-network rates.",
+      "role": null,
+      "bounding_regions": [{"page_number": 1, "polygon": [0.5, 0.7, 4.2, 0.7, 4.2, 0.9, 0.5, 0.9]}],
+      "spans": [{"offset": 0, "length": 40}]
+    },
+    {
+      "content": "Annual Deductible",
+      "role": "sectionHeading",
+      "bounding_regions": [{"page_number": 1, "polygon": [0.5, 1.0, 3.0, 1.0, 3.0, 1.2, 0.5, 1.2]}],
+      "spans": [{"offset": 41, "length": 17}]
+    },
+    {
+      "content": "The annual deductible is $500 per individual and $1,000 per family. Once you meet your deductible, the plan begins to pay its share of covered services.",
+      "role": null,
+      "bounding_regions": [{"page_number": 1, "polygon": [0.5, 1.3, 7.0, 1.3, 7.0, 1.7, 0.5, 1.7]}],
+      "spans": [{"offset": 58, "length": 160}]
+    },
+    {
+      "content": "Cost Sharing",
+      "role": "sectionHeading",
+      "bounding_regions": [{"page_number": 1, "polygon": [0.5, 2.0, 3.0, 2.0, 3.0, 2.2, 0.5, 2.2]}],
+      "spans": [{"offset": 218, "length": 12}]
+    },
+    {
+      "content": "After you meet your deductible, you pay the copay or coinsurance amounts listed below.",
+      "role": null,
+      "bounding_regions": [{"page_number": 1, "polygon": [0.5, 2.3, 7.0, 2.3, 7.0, 2.5, 0.5, 2.5]}],
+      "spans": [{"offset": 230, "length": 88}]
+    }
+  ],
+  "tables": [
+    {
+      "row_count": 4,
+      "column_count": 2,
+      "cells": [
+        {"row_index": 0, "column_index": 0, "content": "Service", "kind": "columnHeader"},
+        {"row_index": 0, "column_index": 1, "content": "Your Cost", "kind": "columnHeader"},
+        {"row_index": 1, "column_index": 0, "content": "Primary Care Visit", "kind": "content"},
+        {"row_index": 1, "column_index": 1, "content": "$20 copay", "kind": "content"},
+        {"row_index": 2, "column_index": 0, "content": "Specialist Visit", "kind": "content"},
+        {"row_index": 2, "column_index": 1, "content": "$40 copay", "kind": "content"},
+        {"row_index": 3, "column_index": 0, "content": "Emergency Room", "kind": "content"},
+        {"row_index": 3, "column_index": 1, "content": "$150 copay", "kind": "content"}
+      ],
+      "bounding_regions": [{"page_number": 1}],
+      "spans": [{"offset": 318, "length": 200}],
+      "caption": {"content": "Table 1: Cost Sharing Summary"}
+    }
+  ],
+  "figures": [
+    {
+      "bounding_regions": [{"page_number": 2, "polygon": [1.0, 3.0, 5.0, 3.0, 5.0, 6.5, 1.0, 6.5]}],
+      "spans": [{"offset": 518, "length": 0}],
+      "caption": {"content": "Figure 1: Network Coverage Map"}
+    }
+  ],
+  "pages": [
+    {"page_number": 1, "width": 8.5, "height": 11.0, "spans": [{"offset": 0, "length": 518}]},
+    {"page_number": 2, "width": 8.5, "height": 11.0, "spans": [{"offset": 518, "length": 100}]}
+  ],
+  "content": "All amounts shown are in-network rates.\nAnnual Deductible\nThe annual deductible is $500..."
+}

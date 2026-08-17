@@ -1,0 +1,66 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.3.0",
+  "name": "benefit_summary",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": "a3f5e7b2c1d4",
+    "filename": "benefit_summary.pdf"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {"$ref": "#/texts/0"},
+      {"$ref": "#/texts/1"},
+      {"$ref": "#/texts/2"},
+      {"$ref": "#/tables/0"}
+    ],
+    "label": "unspecified"
+  },
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {"$ref": "#/body"},
+      "label": "section_header",
+      "prov": [{"page_no": 1, "bbox": {"l": 36, "t": 700, "r": 400, "b": 720}, "coord_origin": "BOTTOMLEFT", "charspan": [0, 17]}],
+      "text": "Annual Deductible"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {"$ref": "#/body"},
+      "label": "text",
+      "prov": [{"page_no": 1, "bbox": {"l": 36, "t": 670, "r": 540, "b": 690}, "coord_origin": "BOTTOMLEFT", "charspan": [18, 95]}],
+      "text": "All amounts shown are in-network rates. The annual deductible is $500 per individual."
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {"$ref": "#/body"},
+      "label": "text",
+      "prov": [{"page_no": 1, "bbox": {"l": 36, "t": 640, "r": 540, "b": 660}, "coord_origin": "BOTTOMLEFT", "charspan": [96, 180]}],
+      "text": "After you meet your deductible, you pay the copay or coinsurance amounts listed below."
+    }
+  ],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {"$ref": "#/body"},
+      "label": "table",
+      "prov": [{"page_no": 1, "bbox": {"l": 36, "t": 400, "r": 540, "b": 650}, "coord_origin": "BOTTOMLEFT"}],
+      "data": {
+        "table_cells": [
+          {"start_row_offset_idx": 0, "end_row_offset_idx": 1, "start_col_offset_idx": 0, "end_col_offset_idx": 1, "text": "Service", "column_header": true},
+          {"start_row_offset_idx": 0, "end_row_offset_idx": 1, "start_col_offset_idx": 1, "end_col_offset_idx": 2, "text": "Your Cost", "column_header": true},
+          {"start_row_offset_idx": 1, "end_row_offset_idx": 2, "start_col_offset_idx": 0, "end_col_offset_idx": 1, "text": "Primary Care Visit", "column_header": false},
+          {"start_row_offset_idx": 1, "end_row_offset_idx": 2, "start_col_offset_idx": 1, "end_col_offset_idx": 2, "text": "$20 copay", "column_header": false}
+        ],
+        "num_rows": 2,
+        "num_cols": 2
+      },
+      "captions": []
+    }
+  ],
+  "pictures": [],
+  "pages": {
+    "1": {"size": {"width": 612, "height": 792}}
+  }
+}
